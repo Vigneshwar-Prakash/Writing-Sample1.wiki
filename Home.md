@@ -17,5 +17,10 @@ Here is my text.
 
 Welcome to the Writing-Sample1 wiki!
 
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=1DpH-icPpl0"> 
+		<img src="https://img.youtube.com/vi/1DpH-icPpl0/0.jpg" style="width:100%;"> 
+	</a> 
+
 [vigneshwarprakash@gmail.com](mailto:vigneshwarprakash@gmail.com)
 
