@@ -1,3 +1,8 @@
+# Table of Contents
+1. [My Topic Title](#heading-1)
+2. [My topic subtitle](#heading-3)
+
+
 # Heading 1
 Here is my text.
 | Information type | Description |
