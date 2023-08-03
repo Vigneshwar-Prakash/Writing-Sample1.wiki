@@ -6,7 +6,7 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-/blob/c50a2cc3c4cb5e99feb32b4bad40a222fa449535/bird.jpg)
+![An image of a bird. ](https://github.com/Vigneshwar-Prakash/Writing-Sample1/blob/c50a2cc3c4cb5e99feb32b4bad40a222fa449535/bird.jpg)
 ## Heading 2
 
 ### Heading 3
