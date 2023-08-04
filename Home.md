@@ -5,6 +5,12 @@
 
 # Heading 1
 Here is my text.
+
+1. Soft 
+1. Brittle
+1. Hard
+
+
 | Information type | Description |
 --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
@@ -23,4 +29,5 @@ Welcome to the Writing-Sample1 wiki!
 	</a> 
 
 [vigneshwarprakash@gmail.com](mailto:vigneshwarprakash@gmail.com)
+
 
